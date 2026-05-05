@@ -1,0 +1,42 @@
+.footer {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #ecf0f1;
+  padding: 20px 0;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-bottom {
+  text-align: center;
+}
+
+.footer-bottom p {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  color: #bdc3c7;
+}
+
+.footer-bottom-links {
+  font-size: 14px;
+}
+
+.footer-bottom-links a {
+  color: #ecf0f1;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom-links a:hover {
+  color: #007bff;
+  text-decoration: underline;
+}
+
+.footer-bottom-links span {
+  color: #7f8c8d;
+  margin: 0 5px;
+}
