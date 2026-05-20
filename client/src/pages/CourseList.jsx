@@ -5,10 +5,7 @@ function CourseList({ isLoggedIn }) {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const API_URL = process.env.REACT_APP_API_URL;
-
-  useEffect(() => {
-    fetchCourses();
-  }, [fetchStudents]);
+ 
 
   const fetchCourses = async () => {
     try {
@@ -49,6 +46,10 @@ function CourseList({ isLoggedIn }) {
       alert(err.message);
     }
   };
+useEffect(() => {
+  fetchCourses();
+  // eslint-disable-next-line
+}, []);
 
   if (loading) {
     return <div className="container"><div className="spinner"></div></div>;
@@ -104,5 +105,6 @@ function CourseList({ isLoggedIn }) {
     </div>
   );
 }
-
+  
+ 
 export default CourseList;

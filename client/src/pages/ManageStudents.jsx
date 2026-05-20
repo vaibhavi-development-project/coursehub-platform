@@ -5,9 +5,7 @@ function ManageStudents() {
   const [loading, setLoading] = useState(true);
   const API_URL = process.env.REACT_APP_API_URL;
 
-  useEffect(() => {
-    fetchStudents();
-  }, []);
+ 
 
   const fetchStudents = async () => {
     try {
@@ -38,7 +36,9 @@ function ManageStudents() {
       alert(err.message);
     }
   };
-
+  useEffect(() => {
+    fetchStudents();
+  }, []);
   if (loading) return <div className="container"><div className="spinner"></div></div>;
 
   return (
