@@ -8,7 +8,7 @@ function CourseList({ isLoggedIn }) {
 
   useEffect(() => {
     fetchCourses();
-  }, []);
+  }, [fetchStudents]);
 
   const fetchCourses = async () => {
     try {
